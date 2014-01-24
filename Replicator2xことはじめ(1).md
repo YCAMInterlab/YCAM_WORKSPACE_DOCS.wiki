@@ -11,13 +11,15 @@
 
 ##ことはじめ
 Replicator2xでプリントは、以下の流れで行う。  
-モデルの作成  
-Replicator2x用ファイルの作成  
-Replicator2xでの出力  
+  
+  
+1.モデルの作成  
+2.Replicator2x用ファイルの作成  
+3.Replicator2xでの出力  
   
 
 
-###モデルの作成
+###1.モデルの作成
 何らかのソフトウェアで出力するモデル作成する。
 モデルを作成するソフトウェアはstlファイルを作成できるものであれば何でもよい。
 無料で使えるものにはAutodesk123D、SketchUP、Blenderなどがある。SketchUpが軽くて簡単。
@@ -64,7 +66,7 @@ http://www.guitar-list.com/download-software/convert-sketchup-skp-files-dxf-or-s
 
  
 
-###Replicator2x用ファイルの作成
+###2.Replicator2x用ファイルの作成
  
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image22.png)
 
@@ -100,7 +102,7 @@ PCとReplicator2Xをusbケーブルで接続すれば、直接出力すること
 
  
 
-###Replicator2xでの出力
+###3.Replicator2xでの出力
 準備(フィラメント取り付け、プレヒート)をすませる。
 
 
