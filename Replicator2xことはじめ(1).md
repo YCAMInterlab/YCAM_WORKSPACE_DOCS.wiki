@@ -72,10 +72,11 @@ stlファイルをMakerwareでうまく読み込めないとき
  
 色はobject(“i”)メニューから修正できる。(左右どちらのExtruderから出力するか、選ぶことができる。それぞれのExtruderに何色のフィラメントが取り付けられているかは、”Settings”から設定できる。)
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image12.png)
-
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image06.png)
  
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image12.png)
+
+
 色を変えたところ。
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image33.png)   
@@ -111,5 +112,4 @@ PCとReplicator2Xをusbケーブルで接続すれば、直接出力すること
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image03.jpg) 
 サポートを付けたところ
-
 
