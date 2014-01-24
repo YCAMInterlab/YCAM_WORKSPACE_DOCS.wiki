@@ -7,17 +7,14 @@
 
 [概要]
 トイレ洗面台のノブを製作した。YCAM内のトイレ洗面台のノブ(計4個)が欠損している。ノブはフランス製で生産が終わっている。以上から3Dプリンタを用いて当該ノブを製作することとした。
-  
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image09.jpg)  
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image10.jpg)
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image10.jpg)  
+ 
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image09.jpg)   
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image18.jpg)
-
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image21.jpg)
 
 [方法]
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image32.jpg)
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image32.jpg)  
 ノブ実物の寸法をノギスで計測し、123Dでモデルを作成した。これをPeplicator2xで出力した。
  
 
