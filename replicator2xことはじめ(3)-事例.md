@@ -138,9 +138,9 @@ quality:midとhighとで、製作時間に大きな差が出た(約3倍)。
  
 
 
-完成したデータはThingiverseに保存/公開している。
-Door Nob Base Cover
-http://www.thingiverse.com/thing:87659
+完成したデータはThingiverseに保存/公開している。  
+Door Nob Base Cover  
+http://www.thingiverse.com/thing:87659  
 
 
 [実装]
@@ -168,9 +168,9 @@ iR Servo Remote Control with Arduinoで用いるパーツを製作する。
 [試作]
 マウントレイアウト、周辺部材に接触しないレバーの逃がし方等について、複数の試作を行った。
 プロトタイプ完成後、耐久試験(on/off:1000回)を行い、問題がないことを確認した。(経年劣化については無視することとした。加水分解に対する耐久性の検討など、今後の課題とする。)
-![](x_KOTOHAJIME/image16.png)
+
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image11.png)
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image25.png)
+
 
 
 [出力]
