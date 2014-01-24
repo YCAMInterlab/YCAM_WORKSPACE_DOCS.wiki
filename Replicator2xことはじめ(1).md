@@ -1,4 +1,5 @@
-2013年4月、山口情報芸術センター[YCAM]においてMakerbot Replicator2xを導入した。このドキュメントは、Makerbot Replicator2xの運用に関連する資料である。導入マニュアル、トラブルシューティングとTIPS、利用事例などで構成されている。
+##はじめに
+2013年4月、山口情報芸術センター[YCAM]においてMakerbot Replicator2xを導入した。このドキュメントは、Makerbot Replicator2xの運用に関連する資料で、導入マニュアル、トラブルシューティングとTIPS、利用事例などで構成されている。
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image24.jpg)
 
@@ -9,6 +10,12 @@
 
 
 ##ことはじめ
+Replicator2xでプリントは、以下の流れで行う。  
+モデルの作成  
+Replicator2x用ファイルの作成  
+Replicator2xでの出力  
+  
+
 
 ###モデルの作成
 何らかのソフトウェアで出力するモデル作成する。
@@ -112,4 +119,3 @@ PCとReplicator2Xをusbケーブルで接続すれば、直接出力すること
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image03.jpg) 
 サポートを付けたところ
-
