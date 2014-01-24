@@ -42,14 +42,15 @@ stl形式でExportする。形式を選ばなくてもstlファイルが作成�
  
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image13.png)
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image29.png)
 
 SketcUpでモデルを作成。
 
 
- 
+
 stl形式でExportする。
 SketchUpはそのままではstl形式で出力できない。しかし、以下のプラグイン(無料)を用いれば、出力できる。
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image29.png)
 
 SketchUP用のstl書き出しプラグイン
 Convert Sketchup SKP files to DXF or STL
@@ -107,6 +108,5 @@ PCとReplicator2Xをusbケーブルで接続すれば、直接出力すること
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image03.jpg) 
 サポートを付けたところ
-
 
 
