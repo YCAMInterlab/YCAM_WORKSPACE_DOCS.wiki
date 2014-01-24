@@ -101,13 +101,11 @@ PCとReplicator2Xをusbケーブルで接続すれば、直接出力すること
 
 ###3.Replicator2xでの出力
 準備(フィラメント取り付け、プレヒート)をすませる。
-
-
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image01.jpg)   
-
-
+  
 ファイルを書きこんだSDカードをReplicator2xへ取り付ける。
-メニューから、build form SD cardを選び、目的のファイルを選べば、出力が始まる。
+メニューから、build form SD cardを選び、目的のファイルを選べば、出力が始まる。  
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image01.jpg)    
 
 
 出力が終わるとプレートが下がる。
