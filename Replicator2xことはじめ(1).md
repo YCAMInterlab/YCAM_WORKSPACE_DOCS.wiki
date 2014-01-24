@@ -81,7 +81,8 @@ stlファイルをMakerwareでうまく読み込めないとき
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image33.png)   
 “Make it”からx3gファイル(replicatorが読み込めるファイル)を作成する。
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image01.jpg)   
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image20.png)
  
 QualityとRaft(いかだ状のサポート)、Supportを付けることもできる。
 書き出したファイルをSDカードへコピーする。
@@ -94,11 +95,13 @@ PCとReplicator2Xをusbケーブルで接続すれば、直接出力すること
 ###Replicator2xでの出力
 準備(フィラメント取り付け、プレヒート)をすませる。
 
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image01.jpg)   
+
+
 ファイルを書きこんだSDカードをReplicator2xへ取り付ける。
 メニューから、build form SD cardを選び、目的のファイルを選べば、出力が始まる。
 
-
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image20.png)
 
 出力が終わるとプレートが下がる。
 出力物を取り外し、その他ゴミをプラットフォームから取り除く。
