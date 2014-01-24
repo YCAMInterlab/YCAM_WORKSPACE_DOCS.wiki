@@ -1,5 +1,4 @@
 
-
 2013年4月、山口情報芸術センター[YCAM]においてMakerbot Replicator2xを導入した。このドキュメントは、Makerbot Replicator2xの運用に関連する資料である。導入マニュアル、トラブルシューティングとTIPS、利用事例などで構成されている。
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image24.jpg)
@@ -64,7 +63,6 @@ http://www.guitar-list.com/download-software/convert-sketchup-skp-files-dxf-or-s
  
 stlファイルをMakerwareで読み込む。
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image12.png)
 
 stlファイルをMakerwareでうまく読み込めないとき
 1.いったんstlファイルをMeshLab(別ソフトウェア)に読み込み、そのままstlファイルを書き出す。
@@ -73,6 +71,8 @@ stlファイルをMakerwareでうまく読み込めないとき
 
  
 色はobject(“i”)メニューから修正できる。(左右どちらのExtruderから出力するか、選ぶことができる。それぞれのExtruderに何色のフィラメントが取り付けられているかは、”Settings”から設定できる。)
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image12.png)
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image06.png)
  
