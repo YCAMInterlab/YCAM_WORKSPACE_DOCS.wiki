@@ -1,4 +1,3 @@
-
 2013年4月、山口情報芸術センター[YCAM]においてMakerbot Replicator2xを導入した。このドキュメントは、Makerbot Replicator2xの運用に関連する資料である。導入マニュアル、トラブルシューティングとTIPS、利用事例などで構成されている。
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image24.jpg)
@@ -28,7 +27,6 @@ Autodesk 123Dでモデルを作成。
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image05.png) 
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image22.png)
 
 stl形式でExportする。形式を選ばなくてもstlファイルが作成される。
 
@@ -61,6 +59,8 @@ http://www.guitar-list.com/download-software/convert-sketchup-skp-files-dxf-or-s
 
 ###Replicator2x用ファイルの作成
  
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image22.png)
+
 stlファイルをMakerwareで読み込む。
 
 
