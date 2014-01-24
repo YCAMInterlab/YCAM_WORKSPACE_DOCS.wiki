@@ -2,6 +2,9 @@
 
 2013年4月、山口情報芸術センター[YCAM]においてMakerbot Replicator2xを導入した。このドキュメントは、Makerbot Replicator2xの運用に関連する資料である。導入マニュアル、トラブルシューティングとTIPS、利用事例などで構成されている。
 
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image24.jpg)
+
+
 免責事項:
 このドキュメントは、試行錯誤しながらノウハウを蓄積、共有する事を目的としています。
 筆者らは、このドキュメントに掲載した情報の利用によって利用者等に何らかの損害が発生したとしても、かかる損害については一切の責任を負うものではありません。掲載内容に誤りがあった場合も同様です。利用については、いわゆる自己責任でお願いします。
@@ -14,16 +17,20 @@
 モデルを作成するソフトウェアはstlファイルを作成できるものであれば何でもよい。
 無料で使えるものにはAutodesk123D、SketchUP、Blenderなどがある。SketchUpが軽くて簡単。
 
-既存のモデルデータを用いても良い。
-Thingiverse
-http://www.thingiverse.com
+既存のモデルデータを用いても良い。  
+Thingiverse  
+http://www.thingiverse.com  
 
 
 ####(Autodesk123Dの場合)
  
-Autodesk 123Dでモデルを作成。
+Autodesk 123Dでモデルを作成。  
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image00.png)
 
- 
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image05.png) 
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image22.png)
+
 stl形式でExportする。形式を選ばなくてもstlファイルが作成される。
 
 
@@ -33,8 +40,12 @@ stl形式でExportする。形式を選ばなくてもstlファイルが作成�
 ####(SketchUpの場合)
 
  
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image13.png)
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image29.png)
 
 SketcUpでモデルを作成。
+
 
  
 stl形式でExportする。
@@ -52,6 +63,8 @@ http://www.guitar-list.com/download-software/convert-sketchup-skp-files-dxf-or-s
  
 stlファイルをMakerwareで読み込む。
 
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image12.png)
+
 stlファイルをMakerwareでうまく読み込めないとき
 1.いったんstlファイルをMeshLab(別ソフトウェア)に読み込み、そのままstlファイルを書き出す。
 2.書き出したファイルをMakerwareに読み込む。
@@ -59,10 +72,14 @@ stlファイルをMakerwareでうまく読み込めないとき
 
  
 色はobject(“i”)メニューから修正できる。(左右どちらのExtruderから出力するか、選ぶことができる。それぞれのExtruderに何色のフィラメントが取り付けられているかは、”Settings”から設定できる。)
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image06.png)
  
 色を変えたところ。
- 
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image33.png) 
 “Make it”からx3gファイル(replicatorが読み込めるファイル)を作成する。
+
  
 QualityとRaft(いかだ状のサポート)、Supportを付けることもできる。
 書き出したファイルをSDカードへコピーする。
@@ -78,7 +95,9 @@ PCとReplicator2Xをusbケーブルで接続すれば、直接出力すること
 ファイルを書きこんだSDカードをReplicator2xへ取り付ける。
 メニューから、build form SD cardを選び、目的のファイルを選べば、出力が始まる。
 
- 
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image01.jpg) 
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image20.png)
 
 出力が終わるとプレートが下がる。
 出力物を取り外し、その他ゴミをプラットフォームから取り除く。
@@ -86,7 +105,7 @@ PCとReplicator2Xをusbケーブルで接続すれば、直接出力すること
 
 
 
- 
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image03.jpg) 
 サポートを付けたところ
 
 
