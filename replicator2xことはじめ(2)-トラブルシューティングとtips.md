@@ -94,8 +94,9 @@ http://www.simple-cnc.com/p3d.html
 [原因]
 出力しようとするオブジェクトに体積がない。モデリングソフト上では立体物に見えるが、中が空洞になっている。
 
-  
-(SketchUpの表示 / 左:体積があるオブジェクト、右:体積がないオブジェクト)
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image16.png)
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image25.png)  
+(SketchUpの表示 / 体積があるオブジェクトと体積がないオブジェクト)
 
 [対策]
 ファイルを修正する。素材のunload/loadを行う。
@@ -258,5 +259,4 @@ http://fab-decchi.net
 「
 　　　l　　」
 ・縦向きにプリントしたほうが反りが少ないかも
-
 
