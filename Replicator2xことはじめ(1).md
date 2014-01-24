@@ -10,9 +10,9 @@
  
 
 ##ことはじめ
-モデルの作成
-Replicator2x用ファイルの作成
-Replicator2xでの出力
+モデルの作成  
+Replicator2x用ファイルの作成  
+Replicator2xでの出力  
 
  
 ##ことはじめ
