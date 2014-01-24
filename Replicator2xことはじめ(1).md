@@ -1,4 +1,4 @@
-#Replicator2xことはじめ(1)
+
 
 2013年4月、山口情報芸術センター[YCAM]においてMakerbot Replicator2xを導入した。このドキュメントは、Makerbot Replicator2xの運用に関連する資料である。導入マニュアル、トラブルシューティングとTIPS、利用事例などで構成されている。
 
