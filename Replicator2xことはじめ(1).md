@@ -30,13 +30,12 @@ http://www.thingiverse.com
 
 
 ####(Autodesk123Dの場合)
- 
+
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image05.png)   
 Autodesk 123Dでモデルを作成。  
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image00.png)
-
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image05.png) 
 
 
+![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image00.png)  
 stl形式でExportする。形式を選ばなくてもstlファイルが作成される。
 
 
