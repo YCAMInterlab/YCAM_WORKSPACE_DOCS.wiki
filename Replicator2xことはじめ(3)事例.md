@@ -159,6 +159,10 @@ http://www.thingiverse.com/thing:87659
 [概要]
 iR Servo Remote Control with Arduinoで用いるパーツを製作する。
 
+iR Servo Remote Control with Arduino  
+https://github.com/yosukesakai/iR_Servo_Remote_Control_with_Arduino  
+  
+
 プロジェクト概要:
 スイッチボックスに納められたトグルスイッチを遠隔操作するシステムを制作する。赤外線リモコンから発信した赤外線をArduinoに接続した赤外線受信モジュールで受信し、信号に応じて、トグルスイッチに接続したサーボモータを動かす。(普通はリレーを制御するシステムを制作するだろうが、もろもろの事情によりこの方式となった。)
 
