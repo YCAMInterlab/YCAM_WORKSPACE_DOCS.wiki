@@ -246,3 +246,7 @@ http://www.youtube.com/watch?v=_aYIsXFaKTs
   
 Printing PLA with MakerBot Replicator 2X  
 http://www.youtube.com/watch?v=FT6HFWIP4As  
+
+PLA vs. ABS on Replicator 2x  
+http://www.reddit.com/r/3Dprinting/comments/1e5lf4/pla_vs_abs_on_replicator_2x/  
+
