@@ -1,4 +1,4 @@
-##はじめに
+###はじめに
 2013年4月、山口情報芸術センター[YCAM]でMakerbot Replicator2xが導入されました。このドキュメントは、Makerbot Replicator2xの運用に関連するもので、導入マニュアル、トラブルシューティングとTIPS、利用事例などで構成されています。
 
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image24.jpg)
@@ -8,7 +8,7 @@
 筆者らは、このドキュメントに掲載した情報の利用によって利用者等に何らかの損害が発生したとしても、かかる損害については一切の責任を負うものではありません。掲載内容に誤りがあった場合も同様です。利用については、いわゆる自己責任でお願いします。
 
 
-##全体のながれ
+###全体のながれ
 Replicator2xでのプリントは、以下のながれで行う。  
   
   
