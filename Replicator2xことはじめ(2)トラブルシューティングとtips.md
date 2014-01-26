@@ -232,9 +232,17 @@ Infillの値を下げる。(20%程度ならOK?)
 
 ##参考情報
 
-FAB丁稚   
+
+####FAB丁稚   
 http://fab-decchi.net   
 アムステルダムのFabLabにいた大網君のウェブサイト(日本語)。  
 Singing 3D printerや、40%廃木材を含んだ木のフィラメントの紹介など。  
   
 
+####PLAの使用
+
+How to Install Makerbot Replicator 2x Upgrade for PLA Prints?  
+http://www.youtube.com/watch?v=_aYIsXFaKTs  
+  
+Printing PLA with MakerBot Replicator 2X  
+http://www.youtube.com/watch?v=FT6HFWIP4As  
