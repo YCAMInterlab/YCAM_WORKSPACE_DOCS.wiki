@@ -226,12 +226,29 @@ Infillの値を下げる。(20%程度ならOK?)
 垂直方向に細長い者なら、横に寝かせて出力する。  
 
 
+###Makerbot Replicator 2Xのヘッドの動きがおかしい
 
+[状況]  
+ヘッドの動きが移動中におかしな位置に動いてしまい、正しい造形ができない現象が起こる。もし、自身のReplicator 2Xにこの現象が当てはまっている人は、事象が該当するかを映像を見て確認してください。  
+http://www.youtube.com/watch?v=KYZfzZVPOog
 
+[対策]  
+一番疑わしいのはX軸ケーブルの断線、接点不良です。稼働させた時に、X軸モーターの根本(コネクタ付近)がスパークしている場合、おおよそケーブルの不良です。この問題は、X軸ケーブルが動きに対してもっと自由に動けるようにすることで解決します。
+
+簡易的な対策としては、右のパネルをはずし、ケーブル根本を固定するインシュロックを切ることで写真のような方法を取ることです。
+![簡易的な対策](https://raw.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/IMG_4273.JPG)
+
+簡易的な対策でも良いのですが、プリンター内の温度変化を抑えるために、右サイドパネルを拡張することをおすすめします。
+![](https://raw.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/IMG_4411.JPG)
+![](https://raw.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/IMG_4413.JPG)
+
+拡張するための3Dモデルはこちら  
+http://www.thingiverse.com/thing:235373  
+
+現在のところ以前のような問題は発生していません。
 
 
 ##参考情報
-
 
 ####FAB丁稚   
 http://fab-decchi.net   
