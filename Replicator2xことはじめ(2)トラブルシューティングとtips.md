@@ -270,5 +270,5 @@ http://www.reddit.com/r/3Dprinting/comments/1e5lf4/pla_vs_abs_on_replicator_2x/
 Printing with PLA on a Makerbot 2X
 > So I took a more MacGyver approach: A pre-oiler for PLA. And so far: It works! I've gotten quite a few PLA prints that have worked beautifully after this hacky fix.
 
-http://thoughtsofaplebeian.blogspot.jp/2013/10/printing-with-pla-on-makerbot-2x.html
+http://thoughtsofaplebeian.blogspot.jp/2013/10/printing-with-pla-on-makerbot-2x.html  
 http://www.thingiverse.com/thing:153807
