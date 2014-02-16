@@ -258,17 +258,18 @@ Singing 3D printerや、40%廃木材を含んだ木のフィラメントの紹�
 
 ####PLAの使用
 
-How to Install Makerbot Replicator 2x Upgrade for PLA Prints?  
+1. How to Install Makerbot Replicator 2x Upgrade for PLA Prints?  
 http://www.youtube.com/watch?v=_aYIsXFaKTs  
   
-Printing PLA with MakerBot Replicator 2X  
+2. Printing PLA with MakerBot Replicator 2X  
 http://www.youtube.com/watch?v=FT6HFWIP4As  
 
-PLA vs. ABS on Replicator 2x  
+3. PLA vs. ABS on Replicator 2x  
 http://www.reddit.com/r/3Dprinting/comments/1e5lf4/pla_vs_abs_on_replicator_2x/  
 
-Printing with PLA on a Makerbot 2X
+4. Printing with PLA on a Makerbot 2X
 > So I took a more MacGyver approach: A pre-oiler for PLA. And so far: It works! I've gotten quite a few PLA prints that have worked beautifully after this hacky fix.
 
-http://thoughtsofaplebeian.blogspot.jp/2013/10/printing-with-pla-on-makerbot-2x.html  
-http://www.thingiverse.com/thing:153807
+    http://thoughtsofaplebeian.blogspot.jp/2013/10/printing-with-pla-on-makerbot-2x.html  
+    http://www.thingiverse.com/thing:153807  
+Makerbot Replicator 2XでPLAを使った出力は、上記4のリンクを参考にし、PLAフィラメントにキャノーラ油(サラダ油)を塗布して通すことでほぼ使用できるようになることを確認した。
