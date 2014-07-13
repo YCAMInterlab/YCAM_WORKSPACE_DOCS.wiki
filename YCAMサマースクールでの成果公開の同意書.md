@@ -14,10 +14,10 @@
 #####[YCAMサマースクールでの成果公開の同意書について](https://github.com/yosukesakai/YCAM_WORKSPACE_DOCS/wiki/YCAMサマースクールでの成果公開の同意書について)
 
   
-#####[YCAMサマースクールで制作した作品の公開についての同意書(プログラムを除く!)](https://github.com/yosukesakai/YCAM_WORKSPACE_DOCS/wiki/YCAMサマースクールで制作した作品の公開についての同意書)  
+#####[YCAMサマースクールで制作した作品の公開についての同意書(一般用:プログラムを除く!)](https://github.com/yosukesakai/YCAM_WORKSPACE_DOCS/wiki/YCAMサマースクールで制作した作品の公開についての同意書)  
 
   
-#####[YCAMサマースクールで制作したプログラムの公開についての同意書(プログラム用!)](https://github.com/yosukesakai/YCAM_WORKSPACE_DOCS/wiki/YCAMサマースクールで制作したプログラムの公開についての同意書)
+#####[YCAMサマースクールで制作したプログラムの公開についての同意書(プログラム用)](https://github.com/yosukesakai/YCAM_WORKSPACE_DOCS/wiki/YCAMサマースクールで制作したプログラムの公開についての同意書)
 
 
 　  
