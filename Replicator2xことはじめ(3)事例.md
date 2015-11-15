@@ -7,15 +7,14 @@
 
 ####[概要]
 
-
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image10.jpg)  
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image10.jpg)  
  
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image09.jpg)   
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image09.jpg)   
 
 トイレ洗面台のノブを製作した。YCAM内のトイレ洗面台のノブ(計4個)が欠損している。ノブはフランス製で生産が終わっている。以上から3Dプリンタを用いて当該ノブを製作することとした。
   
 ####[方法]  
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image32.jpg)    
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image32.jpg)    
 ノブ実物の寸法をノギスで計測し、123Dでモデルを作成した。これをPeplicator2xで出力した。
  
 
@@ -52,7 +51,7 @@
 試作ver.3(high)を出力した。  
  
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image30.jpg) 
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image30.jpg) 
 オリジナルとの比較  
   
 完成したデータはThingiverseに保存/公開している。    
@@ -82,14 +81,14 @@ quality:midとhighとで、製作時間に大きな差が出た(約3倍)。
 ####[仕上]
 アセトンで磨くとよい。市販の除光液(アセトンを含む)を用いて磨いたところ、凹凸を取り除き、ツヤを出すことができ、十分な結果を得た。今回は素材としてABSを用いたが、PLAに対するこの方法の有効性は不明である。
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image34.jpg)
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image07.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image34.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image07.jpg)
 
 
 ####[実装]
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image08.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image08.jpg)
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image15.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image15.jpg)
 
 (20130504)  
 洗面台に取り付けた。接着は混合式接着剤を用いた。栓が稼動し、水張りできるようになった。
@@ -106,7 +105,7 @@ quality:midとhighとで、製作時間に大きな差が出た(約3倍)。
 インフォメーションスペースのシャッター収納ドアのドアノブを取り外したところ、ベースがむき出しになっている。ベースを取り外した場合、見栄えが良くない。
 以上から3Dプリンタを用いて当該ドアノブベースカバーを製作することとした。
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image26.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image26.jpg)
  
 シャッター収納ドア
 
@@ -129,9 +128,9 @@ quality:midとhighとで、製作時間に大きな差が出た(約3倍)。
 
  
 試作品と完成品
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image17.jpg)
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image23.jpg)
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image31.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image17.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image23.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image31.jpg)
 
 [出力]
 本体試作ver.3(mid)とふた試作ver.2を最終稿とし、出力した。
@@ -144,8 +143,8 @@ http://www.thingiverse.com/thing:87659
 
 
 [実装]
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image36.jpg)
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image19.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image36.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image19.jpg)
 取り付けた。
 
 
@@ -173,7 +172,7 @@ https://github.com/yosukesakai/iR_Servo_Remote_Control_with_Arduino
 マウントレイアウト、周辺部材に接触しないレバーの逃がし方等について、複数の試作を行った。
 プロトタイプ完成後、耐久試験(on/off:1000回)を行い、問題がないことを確認した。(経年劣化については無視することとした。加水分解に対する耐久性の検討など、今後の課題とする。)
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image11.png)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image11.png)
 
 
 
@@ -234,9 +233,9 @@ infill 10%で出力した。
 [出力]
 
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image04.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image04.jpg)
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image28.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image28.jpg)
 
 試作品で特に問題なかったので、これをもって完成とした。
 完成したデータはThingiverseに保存/公開している。
@@ -246,7 +245,7 @@ http://www.thingiverse.com/thing:115697
 
 
 [実装]
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image02.jpg) 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image27.jpg)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image02.jpg) 
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image27.jpg)
  
 取り付けた。
