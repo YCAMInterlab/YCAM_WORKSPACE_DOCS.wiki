@@ -197,7 +197,7 @@ ABS溶液を塗布する。
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image35.jpg)  
 ３．カプトンシートの裏フィルムを端から2~3センチはがし、プレートに貼る。（写真は左側からすすめている）   
  
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image14.jpg)  
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image14.jpg)  
 ４.ヘラなどを使って、中心から空気を押し出し貼っていく。片方の手でシートを引っ張りながら押さえていくと、気泡が入りにくい。（手袋をした方がシートには良いかも）　  
   
 ※２〜３センチづつ裏フィルムをはがして作業をすすめていくときれいに仕上がる。裏フィルムは結構固いのでハサミを使用してカットするのがよい。  
