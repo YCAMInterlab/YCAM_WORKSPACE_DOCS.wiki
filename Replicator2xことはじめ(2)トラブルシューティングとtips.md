@@ -91,8 +91,8 @@ http://www.simple-cnc.com/p3d.html
 [原因]  
 出力しようとするオブジェクトに体積がない。モデリングソフト上では立体物に見えるが、中が空洞になっている。  
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image16.png)
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image25.png)  
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image16.png)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image25.png)  
 (SketchUpの表示 / 体積があるオブジェクトと体積がないオブジェクト)  
 
 [対策]  
@@ -194,7 +194,7 @@ ABS溶液を塗布する。
 １．ベースプレートに貼られている黄色いシート（カプトンシート）をはがす。  
 ２．エアダスターなどでベースプレート上のごみを払う。  
 
-![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image35.jpg)  
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image35.jpg)  
 ３．カプトンシートの裏フィルムを端から2~3センチはがし、プレートに貼る。（写真は左側からすすめている）   
  
 ![](https://raw2.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/image14.jpg)  
@@ -236,11 +236,11 @@ http://www.youtube.com/watch?v=KYZfzZVPOog
 一番疑わしいのはX軸ケーブルの断線、接点不良です。稼働させた時に、X軸モーターの根本(コネクタ付近)がスパークしている場合、おおよそケーブルの不良です。この問題は、X軸ケーブルが動きに対してもっと自由に動けるようにすることで解決します。
 
 簡易的な対策としては、右のパネルをはずし、ケーブル根本を固定するインシュロックを切ることで写真のような方法を取ることです。
-![簡易的な対策](https://raw.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/IMG_4273.JPG)
+![簡易的な対策](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/IMG_4273.JPG)
 
 簡易的な対策でも良いのですが、プリンター内の温度変化を抑えるために、右サイドパネルを拡張することをおすすめします。
-![](https://raw.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/IMG_4411.JPG)
-![](https://raw.github.com/yosukesakai/YCAM_WORKSPACE_DOCS/master/images/Replicator2x_KOTOHAJIME/IMG_4413.JPG)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/IMG_4411.JPG)
+![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/IMG_4413.JPG)
 
 拡張するための3Dモデルはこちら  
 http://www.thingiverse.com/thing:235373  
