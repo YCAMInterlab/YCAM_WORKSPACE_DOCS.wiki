@@ -85,7 +85,7 @@ quality:midとhighとで、製作時間に大きな差が出た(約3倍)。
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image07.jpg)
 
 
-####[実装]
+#### [実装]
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image08.jpg)
 
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image15.jpg)
