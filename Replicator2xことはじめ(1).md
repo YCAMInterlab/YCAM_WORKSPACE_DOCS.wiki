@@ -1,4 +1,4 @@
-###はじめに
+### はじめに
 2013年4月、山口情報芸術センター[YCAM]で3DプリンタのMakerbot Replicator2xが導入されました。このドキュメントは、Makerbot Replicator2xの運用に関連するもので、導入マニュアル、トラブルシューティングとTIPS、利用事例などで構成されています。
 
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image24.jpg)
@@ -8,7 +8,7 @@
 筆者らは、このドキュメントに掲載した情報の利用によって利用者等に何らかの損害が発生したとしても、かかる損害については一切の責任を負うものではありません。掲載内容に誤りがあった場合も同様です。利用については、いわゆる自己責任でお願いします。
 
 
-###全体のながれ
+### 全体のながれ
 Replicator2xでのプリントは、以下のながれで行います。  
   
   
@@ -18,7 +18,7 @@ Replicator2xでのプリントは、以下のながれで行います。
   
 
 
-###1.モデルの作成
+### 1.モデルの作成
 何らかのソフトウェアで出力するモデル作成する。
 モデルを作成するソフトウェアはstlファイルを作成できるものであれば何でもよい。
 無料で使えるものにはAutodesk123D、SketchUP、Blenderなどがある。SketchUpが軽くて簡単。
@@ -28,7 +28,7 @@ Thingiverse
 http://www.thingiverse.com  
 
 
-####(Autodesk123Dの場合)
+#### (Autodesk123Dの場合)
 
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image05.png)   
 Autodesk 123Dでモデルを作成。  
@@ -41,7 +41,7 @@ stl形式でExportする。形式を選ばなくてもstlファイルが作成�
 
 
 
-####(SketchUpの場合)
+#### (SketchUpの場合)
 
  
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image13.png)
@@ -62,7 +62,7 @@ http://www.guitar-list.com/download-software/convert-sketchup-skp-files-dxf-or-s
 
  
 
-###2.Replicator2x用ファイルの作成
+### 2.Replicator2x用ファイルの作成
  
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image22.png)
 
@@ -98,7 +98,7 @@ PCとReplicator2Xをusbケーブルで接続すれば、直接出力すること
 
  
 
-###3.Replicator2xでの出力
+### 3.Replicator2xでの出力
 準備(フィラメント取り付け、プレヒート)をすませる。
   
 ファイルを書きこんだSDカードをReplicator2xへ取り付ける。
