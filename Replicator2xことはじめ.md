@@ -4,13 +4,13 @@
 2013年4月、山口情報芸術センター[YCAM]で3DプリンタのMakerbot Replicator2xが導入されました。  
 このドキュメントは、Makerbot Replicator2xの導入と運用に関連するもので、導入マニュアル、トラブルシューティングとTIPS、利用事例などで構成されています。
   
-#####Replicator2xことはじめ(1)
+##### Replicator2xことはじめ(1)
 https://github.com/yosukesakai/YCAM_WORKSPACE_DOCS/wiki/Replicator2xことはじめ(1) 
 
-#####Replicator2xことはじめ(2)トラブルシューティングとtips
+##### Replicator2xことはじめ(2)トラブルシューティングとtips
 https://github.com/yosukesakai/YCAM_WORKSPACE_DOCS/wiki/Replicator2xことはじめ(2)トラブルシューティングとtips  
 
-#####Replicator2xことはじめ(3)事例
+##### Replicator2xことはじめ(3)事例
 https://github.com/yosukesakai/YCAM_WORKSPACE_DOCS/wiki/Replicator2xことはじめ(3)事例  
 
 　
