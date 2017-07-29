@@ -3,9 +3,9 @@
 [iR Servo Remote Control with Arduinoで用いるパーツの制作]  
 [Water Guardの製作]  
 
-###[トイレ洗面台のノブの製作]
+### [トイレ洗面台のノブの製作]
 
-####[概要]
+#### [概要]
 
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image10.jpg)  
  
@@ -13,12 +13,12 @@
 
 トイレ洗面台のノブを製作した。YCAM内のトイレ洗面台のノブ(計4個)が欠損している。ノブはフランス製で生産が終わっている。以上から3Dプリンタを用いて当該ノブを製作することとした。
   
-####[方法]  
+#### [方法]  
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image32.jpg)    
 ノブ実物の寸法をノギスで計測し、123Dでモデルを作成した。これをPeplicator2xで出力した。
  
 
-####[試作]  
+#### [試作]  
  
 試作ver.1  
 開口部内径を12mmで設計、quality:mid  
@@ -46,7 +46,7 @@
 出力対象は球と円筒を組み合わせただけの非常に単純な立体物だが、実用に耐えうる物を作成する必要があった為、複数の試作が必要となった。  
 
 
-####[出力]  
+#### [出力]  
 
 試作ver.3(high)を出力した。  
  
@@ -60,7 +60,7 @@ Nob of Washstand
 http://www.thingiverse.com/thing:87655  
 
 
-####[精度]
+#### [精度]
 
 ノブの開口部を図面上は12.0mmとしたところ、出力されたものの実測値は11.0mmだった。  
 ノブの開口部を図面上は13.0mmとしたところ、出力されたもの(mid)の実測値は12.3mmだった。  
@@ -69,7 +69,7 @@ http://www.thingiverse.com/thing:87655
 設計寸法よりも小さく出力される傾向にある。quality:highだと、誤差が小さくなると考えられる。  
 
 
-####[製作時間]
+#### [製作時間]
   
 ノブ quality:mid 19min  
 ノブ quality:mid with Support 24min  
@@ -78,7 +78,7 @@ http://www.thingiverse.com/thing:87655
 quality:midとhighとで、製作時間に大きな差が出た(約3倍)。  
   
 
-####[仕上]
+#### [仕上]
 アセトンで磨くとよい。市販の除光液(アセトンを含む)を用いて磨いたところ、凹凸を取り除き、ツヤを出すことができ、十分な結果を得た。今回は素材としてABSを用いたが、PLAに対するこの方法の有効性は不明である。
 
 ![](https://github.com/YCAMInterlab/YCAM_WORKSPACE_DOCS/blob/master/images/Replicator2x_KOTOHAJIME/image34.jpg)
@@ -99,7 +99,7 @@ quality:midとhighとで、製作時間に大きな差が出た(約3倍)。
 
  
 
-###[ドアノブベースカバーの製作]
+### [ドアノブベースカバーの製作]
 
 [概要]
 インフォメーションスペースのシャッター収納ドアのドアノブを取り外したところ、ベースがむき出しになっている。ベースを取り外した場合、見栄えが良くない。
@@ -153,7 +153,7 @@ http://www.thingiverse.com/thing:87659
 
 
 
-###[iR Servo Remote Control with Arduinoで用いるパーツの制作]
+### [iR Servo Remote Control with Arduinoで用いるパーツの制作]
 
 [概要]
 iR Servo Remote Control with Arduinoで用いるパーツを製作する。
@@ -219,7 +219,7 @@ http://www.geocities.jp/zattouka/GarageHouse/micon/InfraredCOM/InfraredCOM2.htm
 
  
 
-###[Water Guardの製作]
+### [Water Guardの製作]
 
 [概要]
 大雨時に廊下にて水漏れが発生した。滴下箇所が樋の側であった。水漏れを樋に誘導する水除けを製作することとした。
